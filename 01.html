@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Raj Kumar | Front-End Developer</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background: #0f0f0f;
+            color: #fff;
+        }
+
+        header {
+            background: #111;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.2rem 2rem;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 999;
+            box-shadow: 0 0 10px #0ff;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #0ff;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 1.5rem;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #ccc;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #0ff;
+        }
+
+        section {
+            padding: 100px 20px 80px;
+            max-width: 900px;
+            margin: auto;
+            text-align: center;
+        }
+
+        #hero {
+            background: linear-gradient(to right, #000428, #004e92);
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            padding: 0 20px;
+        }
+
+        .hero-content h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero-content h1 span {
+            color: #0ff;
+        }
+
+        .typing-text {
+            color: #0ff;
+            font-weight: bold;
+        }
+
+        .hero-content p {
+            margin: 1rem 0;
+            font-size: 1.1rem;
+        }
+
+        .btn {
+            padding: 0.7rem 1.5rem;
+            background: #0ff;
+            color: #000;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #00f2ff;
+            transform: scale(1.05);
+        }
+
+        .skills-container,
+        .projects-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+
+        .skill,
+        .project-card {
+            background: #1e1e1e;
+            padding: 1rem 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 0 8px #0ff5;
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 0 12px #0ff;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            max-width: 500px;
+            margin: auto;
+        }
+
+        form input,
+        form textarea {
+            padding: 0.8rem;
+            border: none;
+            border-radius: 5px;
+        }
+
+        form button {
+            background: #0ff;
+            padding: 0.8rem;
+            border: none;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        form button:hover {
+            background: #00f2ff;
+        }
+
+        footer {
+            background: #111;
+            padding: 1rem;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+                background: #000;
+                position: absolute;
+                top: 60px;
+                right: 20px;
+                display: none;
+                border-radius: 10px;
+                padding: 1rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">Raj Kumar</div>
+        <nav>
+            <ul>
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="hero-content">
+            <h1>Hi, I'm <span>Raj Kumar</span></h1>
+            <h2><span class="typing-text"></span></h2>
+            <p>A passionate front-end developer who has already completed several beautiful and responsive websites.</p>
+            <a href="#projects" class="btn">View Projects</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Me</h2>
+        <p>I'm a front-end developer specializing in HTML, CSS, and UI design. I've already worked on multiple demo
+            projects and continuously improve my skills to build modern, attractive websites.</p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2>Skills</h2>
+        <div class="skills-container">
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">Responsive Design</div>
+            <div class="skill">JavaScript (Basic)</div>
+            <div class="skill">UI/UX Design</div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2>My Projects</h2>
+        <div class="projects-container">
+            <div class="project-card">Project 1<br><small>College Website</small></div>
+            <div class="project-card">Project 2<br><small>Landing Page</small></div>
+            <div class="project-card">Project 3<br><small>Portfolio Website</small></div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" rows="5" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Raj Kumar. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Typing effect
+        const texts = ["Front-End Developer", "Web Designer", "UI Enthusiast"];
+        let count = 0;
+        let index = 0;
+        let currentText = '';
+        let letter = '';
+
+        (function type() {
+            if (count === texts.length) count = 0;
+            currentText = texts[count];
+            letter = currentText.slice(0, ++index);
+
+            document.querySelector('.typing-text').textContent = letter;
+            if (letter.length === currentText.length) {
+                count++;
+                index = 0;
+                setTimeout(type, 1200);
+            } else {
+                setTimeout(type, 150);
+            }
+        })();
+    </script>
+
+</body>
+
+</html>
